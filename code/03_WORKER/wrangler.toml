@@ -1,0 +1,17 @@
+name = "vehicle-tracker-bridge"
+main = "index.js"
+compatibility_date = "2026-10-01"
+
+# Secrets are NOT stored in this file. Set them once with:
+#   npx wrangler secret put TB_URL
+#   npx wrangler secret put TB_USER
+#   npx wrangler secret put TB_PASS
+#   npx wrangler secret put APP_PASSWORD
+#   npx wrangler secret put SESSION_SECRET
+#
+# Deploy:
+#   npx wrangler deploy
+#
+# The Worker URL looks like:
+#   https://vehicle-tracker-bridge.<your-subdomain>.workers.dev
+# Paste it into dashboard/config.js -> WORKER_URL
